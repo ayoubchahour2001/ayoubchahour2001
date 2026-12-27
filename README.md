@@ -1,6 +1,20 @@
 # Hi, I'm Ayoub Chahour 👋
 
-Junior software engineer passionate about programming, Data & AI automation | Python, Java, C, C++, Rust, JS | 42 Madrid | Open to work in Europe
+**Junior Software Engineer | Data & AI automation**
+
+I'm passionate about programming, and I love taking a backend problem apart until I find a clean solution. I learn by building web apps with real databases.
+
+- 🔧 **Backend:** Python, Java, PHP, SQL and Docker
+- 📊 **Focus:** data, and turning messy information into useful tools
+- 🤖 **Exploring now:** AI automation, to save people time on repetitive work
+
+## Projects
+
+| Project | What it is | Made with |
+|---|---|---|
+| [ComptaPro](https://github.com/ayoubchahour2001/comptapro) | Accounting web app for Moroccan companies: journals, VAT, balance sheet, Excel import, and Excel and PDF export | Python, Django, React, TypeScript, PostgreSQL |
+| [CMS Magazin](https://github.com/ayoubchahour2001/cms-magazin) | Store management prototype, in progress | Java, Spring Boot, MySQL, Docker |
+| [Chucheria](https://github.com/ayoubchahour2001/chucheria) | Small app to add, edit and delete the products of a sweet shop | PHP, MySQL, Docker |
 
 ## My contributions
 
@@ -10,23 +24,4 @@ Junior software engineer passionate about programming, Data & AI automation | Py
   <img alt="A snake moving across my GitHub contribution graph" src="https://raw.githubusercontent.com/ayoubchahour2001/ayoubchahour2001/output/snake.svg">
 </picture>
 
-## Projects
-
-| Project | What it is | Made with |
-|---|---|---|
-| [ComptaPro](https://github.com/ayoubchahour2001/comptapro) | Accounting web app for Moroccan companies | Python, Django, React, TypeScript, PostgreSQL |
-| [push_swap](https://github.com/ayoubchahour2001/push_swap) | Sorts numbers using two stacks and a limited set of moves | C |
-| [pipex](https://github.com/ayoubchahour2001/pipex) | Recreates shell pipes with processes | C |
-| [get_next_line](https://github.com/ayoubchahour2001/get_next_line) | Reads a file one line at a time | C |
-| [libft](https://github.com/ayoubchahour2001/libft) | My own C standard library functions | C |
-| [CMS Magazin](https://github.com/ayoubchahour2001/cms-magazin) | Store management prototype, in progress | Java, Spring Boot |
-
-## Languages
-
-- **Programming:** C, C++, Python, Rust, PHP, JavaScript
-- **Spoken:** English, Spanish, Arabic, French
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/ayoub-chahour/)
-Email: ayoub.chahour@gmail.com
+💬 Let's talk about code: [LinkedIn](https://www.linkedin.com/in/ayoub-chahour/)
