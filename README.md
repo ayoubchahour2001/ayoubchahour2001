@@ -1,6 +1,6 @@
 # Hi, I'm Ayoub Chahour 👋
 
-Junior Backend Developer passionate about programming, AI automation and solving real problems | Python, Java, PHP, C | 42 Madrid | Open to work in Europe
+Junior software engineer passionate about programming, Data & AI automation | Python, Java, C, C++, Rust, JS | 42 Madrid | Open to work in Europe
 
 ## My contributions
 
@@ -24,8 +24,9 @@ Junior Backend Developer passionate about programming, AI automation and solving
 ## Languages
 
 - **Programming:** C, C++, Python, Rust, PHP, JavaScript
-- **Spoken:** Arabic, French, English, Spanish
+- **Spoken:** English, Spanish, Arabic, French
 
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/ayoub-chahour/)
+Email: ayoub.chahour@gmail.com
