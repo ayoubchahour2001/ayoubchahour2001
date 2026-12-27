@@ -13,6 +13,7 @@ I'm passionate about programming, and I love taking a backend problem apart unti
 | Project | What it is | Made with |
 |---|---|---|
 | [ComptaPro](https://github.com/ayoubchahour2001/comptapro) | Accounting web app for Moroccan companies: journals, VAT, balance sheet, Excel import, and Excel and PDF export | Python, Django, React, TypeScript, PostgreSQL |
+| [GymManager](https://github.com/ayoubchahour2001/GymManager) | Gym management web app: classes, bookings, members, payments and three user roles | PHP, MySQL, Tailwind CSS, Docker |
 | [CMS Magazin](https://github.com/ayoubchahour2001/cms-magazin) | Store management prototype, in progress | Java, Spring Boot, MySQL, Docker |
 | [Chucheria](https://github.com/ayoubchahour2001/chucheria) | Small app to add, edit and delete the products of a sweet shop | PHP, MySQL, Docker |
 
