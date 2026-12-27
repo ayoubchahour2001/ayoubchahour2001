@@ -1,8 +1,6 @@
 # Hi, I'm Ayoub Chahour 👋
 
-Junior software developer based in Bilbao, Spain. I finished DAM (multiplatform application development) in June 2026 and I study at 42 Madrid.
-
-I'm looking for my first developer job in Europe, and I'm ready to relocate.
+Junior Backend Developer passionate about programming, AI automation and solving real problems | Python, Java, PHP, C | 42 Madrid | Open to work in Europe
 
 ## My contributions
 
