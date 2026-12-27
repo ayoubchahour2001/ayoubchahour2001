@@ -1,14 +1,12 @@
 # Hi, I'm Ayoub Chahour 👋
 
-Junior software engineer passionate about programming, Data & AI automation | Python, Java, C, C++, Rust, JS | 42 Madrid | Open to work in Europe
+**Junior Software Engineer | Data & AI automation**
 
-## My contributions
+I'm passionate about programming, and I love taking a backend problem apart until I find a clean solution. I learn by building web apps with real databases.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ayoubchahour2001/ayoubchahour2001/output/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ayoubchahour2001/ayoubchahour2001/output/snake.svg">
-  <img alt="A snake moving across my GitHub contribution graph" src="https://raw.githubusercontent.com/ayoubchahour2001/ayoubchahour2001/output/snake.svg">
-</picture>
+- 🔧 **Backend:** Python, Java, PHP, SQL and Docker
+- 📊 **Focus:** data, and turning messy information into useful tools
+- 🤖 **Exploring now:** AI automation, to save people time on repetitive work
 
 ## Projects
 
@@ -19,12 +17,12 @@ Junior software engineer passionate about programming, Data & AI automation | Py
 | [CMS Magazin](https://github.com/ayoubchahour2001/cms-magazin) | Store management prototype, in progress | Java, Spring Boot |
 | [Chucheria](https://github.com/ayoubchahour2001/chucheria) | Small app to add, edit and delete the products of a sweet shop | PHP, MySQL, Docker |
 
-## Languages
+## My contributions
 
-- **Programming:** C, C++, Python, Rust, PHP, JavaScript
-- **Spoken:** English, Spanish, Arabic, French
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ayoubchahour2001/ayoubchahour2001/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ayoubchahour2001/ayoubchahour2001/output/snake.svg">
+  <img alt="A snake moving across my GitHub contribution graph" src="https://raw.githubusercontent.com/ayoubchahour2001/ayoubchahour2001/output/snake.svg">
+</picture>
 
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/ayoub-chahour/)  
-Email: ayoub.chahour@gmail.com
+💬 Let's talk about code: [LinkedIn](https://www.linkedin.com/in/ayoub-chahour/)
